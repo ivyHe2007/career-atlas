@@ -1,0 +1,6 @@
+{
+  "updatedAt": null,
+  "note": "由 .github/workflows/daily_jd_sync.yml 每天北京时间 07:00 自动抓取并更新",
+  "sources": [],
+  "jds": []
+}
