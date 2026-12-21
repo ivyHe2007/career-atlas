@@ -1,14 +1,16 @@
 {
-  "updatedAt": "2026-12-22 01:24",
+  "updatedAt": "2026-12-22 03:49",
   "sources": [
-    "美团"
+    "美团",
+    "腾讯",
+    "字节跳动"
   ],
-  "count": 25,
+  "count": 110,
   "jds": [
     {
       "jdId": "MT-84690",
-      "careerId": "backend-dev",
-      "careerName": "后端开发工程师",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
       "company": "美团",
       "title": "财务科技-AI全栈实习生",
       "city": "北京市、上海市",
@@ -146,8 +148,8 @@
     },
     {
       "jdId": "MT-92706",
-      "careerId": "backend-dev",
-      "careerName": "后端开发工程师",
+      "careerId": "pcb-hw",
+      "careerName": "硬件开发工程师",
       "company": "美团",
       "title": "综合分析实习生",
       "city": "北京市",
@@ -226,8 +228,8 @@
     },
     {
       "jdId": "MT-20715",
-      "careerId": "pmo-delivery",
-      "careerName": "项目管理 / 交付经理",
+      "careerId": "pcb-hw",
+      "careerName": "硬件开发工程师",
       "company": "美团",
       "title": "软件交付决策规划实习生",
       "city": "北京市、深圳市",
@@ -245,8 +247,8 @@
     },
     {
       "jdId": "MT-56224",
-      "careerId": "backend-dev",
-      "careerName": "后端开发工程师",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
       "company": "美团",
       "title": "静态感知实习生",
       "city": "北京市",
@@ -265,8 +267,8 @@
     },
     {
       "jdId": "MT-09155",
-      "careerId": "backend-dev",
-      "careerName": "后端开发工程师",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
       "company": "美团",
       "title": "海外效果广告投放实习生",
       "city": "北京市",
@@ -284,8 +286,8 @@
     },
     {
       "jdId": "MT-14665",
-      "careerId": "tech-consulting",
-      "careerName": "科技咨询 / 行业顾问",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
       "company": "美团",
       "title": "【实习】Keeta-后台产品实习生",
       "city": "北京市",
@@ -324,8 +326,8 @@
     },
     {
       "jdId": "MT-48428",
-      "careerId": "backend-dev",
-      "careerName": "后端开发工程师",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
       "company": "美团",
       "title": "闪购-Agent产品实习生",
       "city": "北京市",
@@ -344,8 +346,8 @@
     },
     {
       "jdId": "MT-96670",
-      "careerId": "backend-dev",
-      "careerName": "后端开发工程师",
+      "careerId": "qa-sdet",
+      "careerName": "测试开发工程师",
       "company": "美团",
       "title": "自动驾驶软件测试实习生",
       "city": "深圳市",
@@ -364,8 +366,8 @@
     },
     {
       "jdId": "MT-99717",
-      "careerId": "backend-dev",
-      "careerName": "后端开发工程师",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
       "company": "美团",
       "title": "搜推产品实习生",
       "city": "北京市",
@@ -384,8 +386,8 @@
     },
     {
       "jdId": "MT-51866",
-      "careerId": "backend-dev",
-      "careerName": "后端开发工程师",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
       "company": "美团",
       "title": "无人车业务部-感知世界模型算法实习生",
       "city": "北京市",
@@ -422,8 +424,8 @@
     },
     {
       "jdId": "MT-90033",
-      "careerId": "user-ops",
-      "careerName": "用户 / 增长运营",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
       "company": "美团",
       "title": "营销和产品运营实习生",
       "city": "上海市",
@@ -462,8 +464,8 @@
     },
     {
       "jdId": "MT-64634",
-      "careerId": "solutions-architect",
-      "careerName": "解决方案架构师",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
       "company": "美团",
       "title": "自动驾驶软件测试实习生",
       "city": "北京市",
@@ -497,6 +499,1565 @@
         "大学本科及以上学历，建筑、室内设计、环境设计、土木工程等相关专业背景。",
         "熟练使用绘图软件，能看懂建筑平面图并独立完成高质量图纸输出。",
         "具备良好的空间理解能力与审美素养，绘图细致严谨、出错率低。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-11222",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "美团",
+      "title": "美团闪购搜索产品实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4986811222&highlightIdentifier=campus",
+      "responsibilities": [
+        "参与搜索AI 能力建设，包括大模型在召回、排序、纠错等环节的应用探索，协助降低搜索 Badcase 率，提升供需匹配的精准性；",
+        "参与团队 AI 基础能力建设，如基于用户上下文的意图理解、领域知识库建设等；",
+        "参与搜索效果评估工作，协助构建评测 Case 集与评估标准，结合线上指标与人工评测，推动搜索效果优化迭代；"
+      ],
+      "concreteRequirements": [
+        "大学本科及以上学历，计算机、人工智能等相关专业优先；",
+        "深度使用过大模型产品（ChatGPT / Claude / Codex等），有自己的使用心得；",
+        "具备较强的数据分析能力，能基于数据驱动产品迭代与决策；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-66956",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "美团",
+      "title": "内容运营实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4909766956&highlightIdentifier=campus",
+      "responsibilities": [
+        "负责美团出海业务电商商详等核心内容的制作，熟练使用AI制图工具完成内容生产与优化，提升商品内容的产出效率与质量",
+        "负责对应品类重点商品的内容产出与优化，挖掘类目下商品的核心买/卖点，通过有效、准确的内容表达提高商品转化",
+        "定期配合团队完成内容素材整理、内容调研等工作，与采购、商品运营等团队高效协作，快速响应业务需求，推动项目落地"
+      ],
+      "concreteRequirements": [
+        "本科以上学历，专业不限；英语能力强，会阿拉伯语加分，有互联网电商内容运营经验，对不同类目商品的内容有较深认知、AI能力强的加分",
+        "审美过关，有熟练的AI图片工具（Gemini Nano Banana, GPT, Midjourney, Canva AI等）使用经验，能独立高效地完成商品内容制作的全流程",
+        "具备基本数据处理与分析能力，熟练使用数据分析工具，有SQL数据处理经验加分"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-45484",
+      "careerId": "ai-pm",
+      "careerName": "AI 产品经理",
+      "company": "美团",
+      "title": "AI产品运营实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4998345484&highlightIdentifier=campus",
+      "responsibilities": [
+        "AI场景探索与应用落地：",
+        "Agent场景构建探索：参与AI智能体（Agent）在实际业务中的场景挖掘、配置与效果调优。",
+        "AI数字助手应用探索：探索并落地AI数字助手在员工学习发展、培训赋能等场景下的创新应用。"
+      ],
+      "concreteRequirements": [
+        "本科或研究生在读（大二、大三优先），专业不限，每周可实习5天，能连续实习6个月以上。",
+        "快速学习能力：面对快速迭代的AI技术和工具，能够迅速上手并转化为实际生产力。",
+        "极强的动手能力：不只停留在想法层面，更愿意亲自动手实践、测试和验证（如配置Agent等）。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-12432",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "内容营销-横向管理实习",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4985012432&highlightIdentifier=campus",
+      "responsibilities": [
+        "横向对接内部各组信息，及时发现并解决各组业务问题；",
+        "探索创新项目，运用AI等工具对项目提效，协助打造案例showcase；",
+        "协助内容营销组织建设，包括评估体系、合规机制、合作伙伴生态治理、财务机制优化等。"
+      ],
+      "concreteRequirements": [
+        "大学本科及以上在读，商科相关专业优先；",
+        "具备良好的文字表达能力，对新事物保持好奇，有AI内容创作或新媒体运营经验者优先；",
+        "熟悉主流社交媒体平台（如小红书、抖音、视频号等）的运营逻辑；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-29040",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
+      "company": "美团",
+      "title": "网约车技术-交易策略算法实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4992629040&highlightIdentifier=campus",
+      "responsibilities": [
+        "负责开发和优化网约车需求引导策略，深入理解并引导用户的打车需求，通过模型算法提高车型推荐效果，帮助用户更好更容易打到车，满足用户个性化用车需求;",
+        "负责开发和优化网约车定价、营销补贴策略，通过机器学习和运筹优化等技术合理分配补贴资源、促进业务增长;",
+        "负责开发和优化网约车用户增长策略，包括站内流量拉新、老用户的促活、流失预警、留存等用户生命周期运营，促进业务增长;"
+      ],
+      "concreteRequirements": [
+        "大学本科及以上学历，计算机、数学、统计学等相关专业;",
+        "对算法和数据挖掘领域有浓厚的兴趣，熟悉常用的数据挖掘和机器学习算法，了解因果推断技术、运筹优化算法、机制设计等;",
+        "具备良好的 AI 工具应用能力，能使用大模型辅助算法调研、策略/模型代码开发与实验数据分析，并验证输出的准确性。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-61421",
+      "careerId": "ai-pm",
+      "careerName": "AI 产品经理",
+      "company": "美团",
+      "title": "AI 产品经理实习生（营销补贴提效方向）",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4991961421&highlightIdentifier=campus",
+      "responsibilities": [
+        "参与营销补贴提效方向的 AI 产品建设，包括大模型在补贴策略生成、投放人群圈选、补贴效果归因等环节的应用探索，协助提升补贴投放的精准性与投产比；",
+        "参与团队 AI 基础能力建设，围绕补贴问答、投放异常诊断、策略建议等场景，梳理业务规则与数据口径，设计产品原型和需求方案，与算法、研发及运营团队协作完成验证和上线。",
+        "参与补贴效果评估工作，协助构建评测 Case 集与评估标准，结合线上指标与人工评测，推动搜索效果优化迭代；"
+      ],
+      "concreteRequirements": [
+        "本科及以上在读，专业不限，计算机、人工智能、统计学、数据科学、经济学等相关专业优先。",
+        "对 AI 产品有好奇心和动手意愿，深度使用过至少一款大模型产品，有自己的使用心得，能结合具体任务说明如何判断和改进输出质量；有提示词设计、工具调用或 Agent 应用实践者优先。",
+        "具备较强的数据分析能力，能借助数据分析工具拆解业务问题；对投入产出和增量效果有基本认识，愿意验证数据背后的原因。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-14654",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "企业业务财务BP实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4972714654&highlightIdentifier=campus",
+      "responsibilities": [
+        "协助财务BP做基本数据处理、报告检查、行业信息收集等",
+        "协助财务BP进行业财一致性治理",
+        "协助财务BP梳理业财数据流转的现状，梳理历史合同（对客侧和供给侧），进行系统数据清洗"
+      ],
+      "concreteRequirements": [
+        "大学本科及以上学历，财务、会计或相关专业背景",
+        "有财务BP实习经验优先",
+        "具备良好的沟通理解能力、认真细致、有责任心"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-64727",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "美团",
+      "title": "到店流量策略项目实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4988264727&highlightIdentifier=campus",
+      "responsibilities": [
+        "独立完成对简单需求的数据分析，并撰写相关产品文档，确保项目进度和质量。",
+        "与运营、研发等团队紧密合作，协调推进项目的开发和上线工作。",
+        "跟进产品上线后的情况，整理并分析相关数据，提出改进意见。"
+      ],
+      "concreteRequirements": [
+        "在校大三及以上学生，计算机及相关专业优先考虑。",
+        "具备优秀的沟通能力和主动思考能力，逻辑清晰，对数据敏感，工作细致、认真，有强烈的责任心。",
+        "能够每周工作5天，且能够实习6个月以上者优先考虑。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-18759",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "电单车财务BP（实习）",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4986518759&highlightIdentifier=campus",
+      "responsibilities": [
+        "协助大区及风控BP整理425+个城市的基础数据档案；",
+        "每月100+城市测算中，协助业务做好城市测算，为业务决策提供重要支持；",
+        "其他基础工作支持。"
+      ],
+      "concreteRequirements": [
+        "良好的沟通能力和业务sense；",
+        "具备处理表格的能力；",
+        "每周至少出勤4天以上"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-17380",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "履约平台技术部-AI开发实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4985717380&highlightIdentifier=campus",
+      "responsibilities": [
+        "参与美团配送核心系统和功能的研发，包括需求分析、系统设计、编码、测试和上线等工作",
+        "参与AI Agent相关需求的研发，能够按照工作任务落地相关功能、学习新技能并积极主动探索新技术",
+        "发现并解决当前系统中存在的问题，持续提升系统效率和质量"
+      ],
+      "concreteRequirements": [
+        "计算机相关专业本科及以上学历",
+        "具备一定的Java功底，熟悉Spring、MySQL、Redis等技术栈，熟悉算法、数据结构、设计模式，编码风格良好",
+        "具备一定的AI Coding编码经验，能够使用AI Coding工具辅助工作提效"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-43097",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "美团",
+      "title": "实习-连锁业务部运营岗-北京-CLC-到餐-营销场运营组",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4977243097&highlightIdentifier=campus",
+      "responsibilities": [
+        "区域特色活动策划与落地",
+        "负责到餐连锁品牌的区域特色营销活动策划与执行，深入理解区域型连锁品牌的经营痛点，制定针对性的活动方案",
+        "建立区域活动运营标准化流程，持续优化活动效率和产出质量"
+      ],
+      "concreteRequirements": [
+        "大学本科及以上学历，有活动运营/营销相关经验，有连锁餐饮行业经验优先",
+        "有独立负责平台级或多品牌活动的经验，具备跨部门沟通协作和资源整合能力",
+        "熟悉直播电商/营销的运营逻辑，有直播/营销项目落地经验者优先"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-05692",
+      "careerId": "pcb-hw",
+      "careerName": "硬件开发工程师",
+      "company": "美团",
+      "title": "基座大模型研究分析实习生",
+      "city": "上海市、北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=2995805692&highlightIdentifier=campus",
+      "responsibilities": [
+        "负责LLM大模型评测算法的研究以及评测模型的训练、优化，具体工作内容包括但不限于：",
+        "深入理解大规模语言模型的模型结构、训练过程以及评测方案，根据模型的训练过程以及评测结果，对大语言模型存在的问题和评测存在的问题进行研究，根据研究结果进行优化落地。",
+        "深入分析模型评测结果中不符合认知的异常，根据具体的异常制定完善的研究策略，通过对比、归纳等方法，产出研究分析结论，指导模型训练优化。"
+      ],
+      "concreteRequirements": [
+        "硕士及以上学历，计算机、数学、统计学或相关专业；",
+        "熟悉Java/Python/C++等编程语言，良好的编码习惯和一定的工程能力",
+        "具有机器学习或深度学习算法的基础知识，熟练掌握自然语言处理、多模态或大模型相关算法和模型；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-64079",
+      "careerId": "pmo-delivery",
+      "careerName": "项目管理 / 交付经理",
+      "company": "美团",
+      "title": "政策合规实习",
+      "city": "深圳市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4981464079&highlightIdentifier=campus",
+      "responsibilities": [
+        "协助整理和准备深圳科创课题验收所需材料。",
+        "支持验收会议协调工作，包括日程安排、会议记录及后续跟进事项。",
+        "协助审核课题交付成果，确保符合资助要求和技术目标。"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读。",
+        "具备较强的细节把控能力，能高效处理多任务并行工作。",
+        "沟通表达清晰，具备主动解决问题的意识和责任心。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-72447",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "美团",
+      "title": "产品经理",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4912472447&highlightIdentifier=campus",
+      "responsibilities": [
+        "负责搜索推荐策略的产品设计与优化，提升用户搜索体验与推荐精准度。",
+        "分析用户行为数据，挖掘搜索意图与推荐场景，制定策略迭代方案。",
+        "协同算法、工程、运营等团队，推动搜索模型与策略的落地与效果评估。"
+      ],
+      "concreteRequirements": [
+        "大学本科及以上学历，计算机、统计学、心理学或相关专业优先。",
+        "熟悉推荐系统或搜索产品逻辑，有策略产品经验者优先。",
+        "具备较强的数据分析能力，熟练使用SQL等工具。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-99961",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "美团",
+      "title": "HR招聘实习生",
+      "city": "深圳市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4611399961&highlightIdentifier=campus",
+      "responsibilities": [
+        "负责境外业务核心算法策略（搜索推荐、补贴营销、供给挖掘、履约调度）的研发工作，致力于帮助业务提升用户体验，支撑境外业务快速发展。",
+        "深入理解境外业务，能够结合境外业务特点定制合理的策略和算法方案，借助算法能力驱动业务增长。",
+        "具体研究方向包括机器学习、深度学习、搜索推荐、调度算法、定价策略、用户营销算法、商家营销算法、时空数据挖掘、供需平衡策略、履约模式研究等。"
+      ],
+      "concreteRequirements": [
+        "人工智能、计算机科学等相关专业背景，扎实的数据结构及算法功底，出色的算法研究和应用能力；",
+        "熟悉机器学习、深度学习、运筹优化、数据挖掘等相关理论和方法，包括常见的算法模型、统计分析方法等；",
+        "具备较强的业务理解和数学建模能力，能快速理解问题、抽象并设计解决方案；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-92512",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "AI全栈工程师",
+      "city": "深圳总部 北京 上海 广州 成都 杭州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707398326592512",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-77184",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "Agent开发工程师",
+      "city": "深圳总部 北京 上海 广州 成都",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707395466077184",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-77185",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "AI应用工程师",
+      "city": "深圳总部 北京 上海 广州 成都",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707395466077185",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-77186",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
+      "company": "腾讯",
+      "title": "AI算法工程",
+      "city": "深圳总部 北京 上海 广州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707395466077186",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-18560",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "技术研究-高性能计算方向",
+      "city": "深圳总部 北京 上海 广州 成都",
+      "url": "https://join.qq.com/post_detail.html?postid=1283126460798018560",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-77984",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "技术研究-基础架构方向",
+      "city": "深圳总部 北京 上海 广州",
+      "url": "https://join.qq.com/post_detail.html?postid=1283126524891177984",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-82912",
+      "careerId": "ai-pm",
+      "careerName": "AI 产品经理",
+      "company": "腾讯",
+      "title": "AI产品经理",
+      "city": "深圳总部 北京 上海 广州",
+      "url": "https://join.qq.com/post_detail.html?postid=1283126456553382912",
+      "responsibilities": [
+        "所属方向：3，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-67648",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "腾讯",
+      "title": "投资运营分析师",
+      "city": "北京",
+      "url": "https://join.qq.com/post_detail.html?postid=1277366754477467648",
+      "responsibilities": [
+        "所属方向：5，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-11040",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "投资分析",
+      "city": "北京",
+      "url": "https://join.qq.com/post_detail.html?postid=1277366755316311040",
+      "responsibilities": [
+        "所属方向：5，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-19904",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "游戏策划培训生",
+      "city": "深圳总部 北京 上海 杭州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282032033786619904",
+      "responsibilities": [
+        "所属方向：3，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-19905",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "腾讯",
+      "title": "游戏发行/运营培训生",
+      "city": "深圳总部 上海",
+      "url": "https://join.qq.com/post_detail.html?postid=1282032033786619905",
+      "responsibilities": [
+        "所属方向：3，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-05056",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "游戏客户端开发",
+      "city": "深圳总部 北京 上海 杭州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282032034373805056",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-04032",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "腾讯",
+      "title": "产品策划",
+      "city": "深圳总部 北京 上海 广州 成都 杭州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707374754604032",
+      "responsibilities": [
+        "所属方向：3，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-04064",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "腾讯",
+      "title": "市场营销",
+      "city": "深圳总部 北京 上海 广州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707375417304064",
+      "responsibilities": [
+        "所属方向：5，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-19776",
+      "careerId": "pmo-delivery",
+      "careerName": "项目管理 / 交付经理",
+      "company": "腾讯",
+      "title": "项目管理",
+      "city": "西安 深圳总部 北京 上海",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707379615819776",
+      "responsibilities": [
+        "所属方向：3，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-19777",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "腾讯",
+      "title": "产品运营",
+      "city": "深圳总部 北京 广州 成都",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707379615819777",
+      "responsibilities": [
+        "所属方向：3，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-82176",
+      "careerId": "solution-sales",
+      "careerName": "大客户技术销售 / 解决方案销售",
+      "company": "腾讯",
+      "title": "商务拓展",
+      "city": "深圳总部 北京 广州 中国香港",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707380882482176",
+      "responsibilities": [
+        "所属方向：5，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-80320",
+      "careerId": "business-analyst",
+      "careerName": "商业分析 / 策略分析",
+      "company": "腾讯",
+      "title": "商业分析",
+      "city": "深圳总部 北京 上海 广州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707381767480320",
+      "responsibilities": [
+        "所属方向：5，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-95616",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "后台开发",
+      "city": "深圳总部 北京 上海 广州 成都 杭州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707383965295616",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-95617",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "移动客户端开发",
+      "city": "深圳总部 北京 广州 成都",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707383965295617",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-45600",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
+      "company": "腾讯",
+      "title": "算法-机器学习方向",
+      "city": "深圳总部 北京 上海 广州 成都",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707390126745600",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-54208",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "2D角色设计",
+      "city": "深圳总部 上海 杭州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707391506654208",
+      "responsibilities": [
+        "所属方向：4，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-54209",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "2D场景设计",
+      "city": "深圳总部 上海 杭州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707391506654209",
+      "responsibilities": [
+        "所属方向：4，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-13760",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "交互设计",
+      "city": "深圳总部 上海",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707392714613760",
+      "responsibilities": [
+        "所属方向：4，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-13761",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "3D场景设计",
+      "city": "深圳总部 上海 广州 杭州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707392714613761",
+      "responsibilities": [
+        "所属方向：4，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-82176",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "视觉设计",
+      "city": "深圳总部 北京 上海",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707393989682176",
+      "responsibilities": [
+        "所属方向：4，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-99392",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
+      "company": "腾讯",
+      "title": "算法-多媒体处理方向",
+      "city": "深圳总部 北京 上海 广州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707403120699392",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-99393",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
+      "company": "腾讯",
+      "title": "算法-多模态方向",
+      "city": "深圳总部 北京 上海 广州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707403120699393",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-02016",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
+      "company": "腾讯",
+      "title": "算法-自然语言处理方向",
+      "city": "深圳总部 北京 上海 广州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707405033302016",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-02017",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
+      "company": "腾讯",
+      "title": "算法-数据科学方向",
+      "city": "深圳总部 北京 上海 广州 成都",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707405033302017",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-36608",
+      "careerId": "ai-infra",
+      "careerName": "AI Infra 工程师",
+      "company": "腾讯",
+      "title": "游戏引擎开发",
+      "city": "深圳总部 北京 上海 成都 杭州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707420237636608",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-24192",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "3D角色设计",
+      "city": "深圳总部 上海 杭州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707425254024192",
+      "responsibilities": [
+        "所属方向：4，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-24193",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "动画",
+      "city": "深圳总部 上海 杭州",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707425254024193",
+      "responsibilities": [
+        "所属方向：4，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-69888",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "特效",
+      "city": "深圳总部 上海",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707427871269888",
+      "responsibilities": [
+        "所属方向：4，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "TX-12864",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "腾讯",
+      "title": "PC客户端开发",
+      "city": "深圳总部 北京 上海 广州 成都",
+      "url": "https://join.qq.com/post_detail.html?postid=1282707439695012864",
+      "responsibilities": [
+        "所属方向：2，详见腾讯校招原页岗位职责"
+      ],
+      "concreteRequirements": [
+        "招聘项目：应届毕业生，面向海内外高校应届生/实习生"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-57301",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
+      "company": "字节跳动",
+      "title": "机器人灵巧手硅胶设计实习生 - Seed Model",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7713858675596757301/detail",
+      "responsibilities": [
+        "团队介绍：字节跳动 Seed 团队成立于 2023 年，致力于寻找通用智能的新方法，追求智能上限，为科技和社会发展作出贡献。",
+        "Seed 团队在 AI 领域拥有长期愿景与决心，团队研究方向涵盖 MLLM、GenMedia、AI for Science、机器人等，在中国、新加坡、美国等地设有实验室和岗位。目前，团队已推出业界领先的通用大模型以及前沿...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。"
+      ],
+      "concreteRequirements": [
+        "硕士及以上学位在读，材料科学与工程、高分子材料、化学、机械或相关专业优先；",
+        "了解硅橡胶等弹性体的材料特性，对硬度、弹性、摩擦、磨损及疲劳等性能有一定理解；",
+        "具备材料制备、性能测试与数据分析基础，了解硅胶浇注、模压、包胶或粘接等工艺者优先；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-34757",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "多模态算法工程师 - TikTok内容安全算法",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7669731505744234757/detail",
+      "responsibilities": [
+        "团队介绍：国际化内容安全算法研究团队致力于为字节跳动国际化产品的用户维护安全可信赖环境，通过开发、迭代机器学习模型和信息系统以更早、更快发掘风险、监控风险、响应紧急事件，团队同时负责产品基座大模型的研发，我们在研发过程中...",
+        "负责多模态大模型在TikTok内容安全场景中的算法研发与落地，包括视频理解、跨模态检索、复杂语义推理等方向；",
+        "探索大模型预训练、后训练及对齐技术，包括但不限于SFT、RL、Reward Model、模型蒸馏等，提升模型在复杂任务中的理解、推理、对齐和泛化能力；"
+      ],
+      "concreteRequirements": [
+        "届获得硕士及以上学位，计算机、人工智能等相关专业背景；",
+        "具备扎实的算法基础，熟悉大语言模型、多模态大模型或视觉语言模型相关技术，对LLM、VLM、Agent、视频理解、多模态检索、RL、Agentic RL等一个或多个方向有深入理解；",
+        "具备扎实的算法工程实现能力，熟悉常见的大模型训练与推理框架，能够独立完成模型训练、调优、评估和性能优化；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-67125",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "大数据AI工程师 - 抖音用户增长",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7665314139103267125/detail",
+      "responsibilities": [
+        "团队介绍：抖音用户增长（User Growth）负责抖音、今日头条、番茄小说等多个产品的用户增长业务，建立行业领先的增长和营销技术，打造极致的用户体验。加入我们，有机会参与亿级用户场景的开发与架构工作，也有机会从数据出发...",
+        "参与字节跳动用户行为的理解和建模，帮助业务洞察用户需求，促进业务增长；",
+        "基于用户数据和业务数据，深度参与各业务线增长的离线、实时数据仓库建设工作；"
+      ],
+      "concreteRequirements": [
+        "届获得本科及以上学历，计算机、数据等相关专业优先；",
+        "扎实的计算机编程能力，会使用SQL，掌握C/C++、Java、Python、Scala中任意一门编程语言；",
+        "熟悉数据仓库实施方法论、了解数据仓库体系优先；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-24661",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "基于多模态大模型的视频分析/理解/画质评估及增强与视频智能编码/表达-音视频技术（杭州）",
+      "city": "杭州",
+      "url": "https://jobs.bytedance.com/campus/position/7628573292417124661/detail",
+      "responsibilities": [
+        "团队介绍：视频与边缘部门承载了字节跳动的媒体内容分发基建及技术中台，支持了字节跳动全系产品，如抖音、今日头条、番茄小说、西瓜视频等APP的点播、直播、实时通信、图片等多媒体业务发展，同时将业务发展过程中沉淀下来的技术能力...",
+        "随着4K、HDR等技术成为主流标准，消费者对视频画质的要求日益提升。然而，视频在拍摄、传输和压缩过程中，画质往往受损，影响观看体验。多模态大模型的出现为视频分析、理解、画质评估、及画质增强提供了新的可能性，因此希望能够探...",
+        "画质分析以及人眼感知：利用多模态大模型，深入分析视频内容及画质退化问题，研究人眼对色彩、帧率、清晰度等画质维度的感知能力，从而使得画质评估更为准确，画质增强对退化的处理更为智能，增强的结果更符合人眼主观；"
+      ],
+      "concreteRequirements": [
+        "届毕业，获得博士学位，人工智能、计算机、通信等相关专业优先；",
+        "优秀的代码能力、数据结构和基础算法功底或芯片架构设计；",
+        "在TPAMI/CVPR/NeurIPS/ICCV等顶级期刊会议上发表论文者优先；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-24997",
+      "careerId": "digital-ic",
+      "careerName": "数字 IC 设计工程师",
+      "company": "字节跳动",
+      "title": "工艺器件工程师（存算与AI） - 芯片研发",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7694552176119924997/detail",
+      "responsibilities": [
+        "团队介绍：字节芯片研发团队目前工作主要集中在芯片设计环节，主要围绕字节自身业务展开芯片探索，为字节多项业务的专用场景定制硬件优化，设计多款基于先进半导体工艺的云端复杂芯片，以期提升性能、降低成本。早期若干芯片项目已经进入...",
+        "负责IGZO、电容、硅晶体管器件的版图设计、FLOW与工艺集成方案；",
+        "负责相关器件电性测试与分析；"
+      ],
+      "concreteRequirements": [
+        "届获得博士学位，微电子、集成电路、电子工程、应用物理等相关专业优先；",
+        "深入掌握半导体物理、器件物理、电路理论等知识；",
+        "有版图设计、FET电学测试、高频测试、噪声测试等经验；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-31621",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "多模态大模型算法实习生 - TikTok算法",
+      "city": "上海",
+      "url": "https://jobs.bytedance.com/campus/position/7592123016505231621/detail",
+      "responsibilities": [
+        "团队介绍：TikTok搜推算法团队，负责TikTok短视频产品的基础推荐、搜索算法，加入我们，你能接触到包括搜索、用户增长、社交、直播、内容创造、内容消费等业务场景，直接为核心用户体验负责，支持产品在全球赛道上高速发展。...",
+        "ByteIntern：面向2027届毕业生（2026年9月-2027年8月期间毕业），为符合岗位要求的同学提供转正机会。",
+        "负责国际化短视频业务中的自然语言处理（NLP）算法工作，探索NLP技术在各业务中的应用，实现业务指标的增长；"
+      ],
+      "concreteRequirements": [
+        "届硕士及以上学位在读，计算机、数学、软件工程、物理等相关专业优先；",
+        "熟悉自然语言处理理论和技术，了解学术界在NLP领域的最新进展；有相关领域会议期刊论文/比赛名次者优先；",
+        "熟悉Linux平台以及常用深度学习框架PyTorch/TensorFlow等；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-22757",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "字节跳动",
+      "title": "AI项目（评测方向）实习生 - TikTok",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7720218247465322757/detail",
+      "responsibilities": [
+        "团队介绍：TikTok是一个覆盖150个国家和地区的国际短视频平台，我们希望通过TikTok发现真实、有趣的瞬间，让生活更美好。TikTok在全球各地设有办公室，全球总部位于洛杉矶和新加坡，办公地点还包括纽约、伦敦、都柏...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "负责AI项目标注结果的复核与质量分析，支撑数据Agent的评测集建设和模型迭代；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，统计/计算机/数据科学等相关专业；",
+        "熟练SQL，会Python（Pandas）优先；细致严谨、判断尺度稳定，文档表达清晰；对大模型/Text2SQL有基本认知，有标注质检或模型评测经验优先；出勤时间：一周4天及以上。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-85765",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "字节跳动",
+      "title": "娱乐内容运营（综艺方向）实习生 - 抖音运营",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7719375857320085765/detail",
+      "responsibilities": [
+        "团队介绍：负责抖音知识，兴趣，消费，生活，娱乐等垂类的创作者运营，主要目标为提升抖音内容供给，探索多元化的作者变现和商业模式，促进多领域的创作者更好地在平台经营和成长。同时也包括抖音中长视频、演出相关业务。",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "参与抖音作者综艺运营，聚焦内容经营与宣发运营，在团队指导下可以独立跟进一个细分作者内容方向；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读；",
+        "熟悉抖音内容生态，关注综艺和作者内容，对内容商业化有兴趣；具备良好的内容判断和文案能力，能从节目中提炼值得传播的看点；有节目宣发或品牌合作经验者优先；",
+        "具备基础设计和剪辑能力，能使用Photoshop、剪映或同类工具，独立完成封面制作、战报排版和视频剪辑；有相关作品者优先；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-95973",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "数据分析实习生 - 抖音UGC",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7713943788708595973/detail",
+      "responsibilities": [
+        "团队介绍：我们为抖音UGC的交流活跃与氛围负责，通过激发用户分享其兴趣爱好、衣食住行真实生活，逐渐构建真诚互动、具有一定利他性的UGC内容生态。团队组成多元， 有成员通过敏锐的用户洞察做产品创新，有成员凭借对内容风向的前...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "业务指标体系建设：负责UGC相关内容从供给到分发全链路的指标体系建设，搭建高效看板以及建立监控机制；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，数学、统计学、计算机、数据科学等相关专业优先；",
+        "熟练掌握SQL，熟练掌握至少一种数据分析语言（Python/R），能够独立完成数据清洗、建模与可视化工作；",
+        "有数据分析实习经验者优先，深入学习统计学原理，对A/B实验的评估框架与常见误区有所了解；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-53893",
+      "careerId": "ai-pm",
+      "careerName": "AI 产品经理",
+      "company": "字节跳动",
+      "title": "语音大模型小语种运营实习生（印尼语/马来语） - Data语音",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7670011255843653893/detail",
+      "responsibilities": [
+        "团队介绍：Data-语音团队致力于语音、音乐等大模型AIGC技术的研发和产品创新，我们的使命是通过多模态AIGC音频技术赋能内容创作和语音交互，让内容生产、消费与互动变得更加简单、沉浸、多元化。当前团队已有成熟的大模型语...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "结合印尼语/马来语语音学知识，完善发音规则、韵律模型和评测标准，为算法团队提供语言学支撑；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，印尼语/马来语、语言学或相关专业优先；",
+        "具备扎实的印尼语或马来语能力，能从专业角度描述语言规则、语音和表达特征；",
+        "对语音有较好的感知力，能够分辨音素差异，感知音高、重音和韵律变化；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-32405",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "字节跳动",
+      "title": "安全攻防工程师 - 安全与风控",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7666037078211332405/detail",
+      "responsibilities": [
+        "团队介绍：我们团队为字节跳动旗下各类业务线提供信息安全保障。通过与各业务团队紧密协作，我们针对其特定的运营及业务需求，设计并落地专属安全策略。依托安全部门的专业能力，我们交付与业务目标高度契合、兼具成本效益与可扩展性的安...",
+        "识别业务安全风险，挖掘业务安全需求，统一推进风险治理；",
+        "推动集团安全要求及工具在业务线落地，提供相关技术支持与培训；"
+      ],
+      "concreteRequirements": [
+        "届获得本科及以上学历，信息安全、计算机、通信相关专业优先；",
+        "对信息安全理论知识有较为全面的掌握，包括网络安全、系统安全、应用安全、数据安全等，深入了解其中至少一个领域；",
+        "缜密的逻辑思考与分析能力；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-32882",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "用户增长算法实习生 - TikTok算法",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7524257509268932882/detail",
+      "responsibilities": [
+        "团队介绍：TikTok搜推算法团队，负责TikTok短视频产品的基础推荐、搜索算法，加入我们，你能接触到包括搜索、用户增长、社交、直播、内容创造、内容消费等业务场景，直接为核心用户体验负责，支持产品在全球赛道上高速发展。...",
+        "ByteIntern：面向2027届毕业生（2026年9月-2027年8月期间毕业），为符合岗位要求的同学提供转正机会。",
+        "负责TikTok的算法工作，包括但不限于：短视频推荐、LLM应用、内容理解、Agentic Research、因果推断等，为用户提供产品体验；"
+      ],
+      "concreteRequirements": [
+        "届硕士及以上学位在读，计算机、软件工程等相关专业优先；",
+        "具备优秀的编码能力，扎实的数据结构和算法功底；",
+        "优秀的分析问题和解决问题的能力，对解决具有挑战性问题充满激情；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-39157",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "字节跳动",
+      "title": "图文内容运营实习生（AIGC方向） - TikTok Shop",
+      "city": "深圳",
+      "url": "https://jobs.bytedance.com/campus/position/7720523571295439157/detail",
+      "responsibilities": [
+        "团队介绍：TikTok Shop 是 TikTok 旗下的兴趣电商。平台汇聚全球优质商家与创作者，通过短视频、直播等多场景连接消费者，让新奇好物畅销全球，让美好生活触手可得。目前团队分布在美国、英国、法国、印尼、墨西哥、...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "AIGC模板及素材生产：结合EU不同国家、不同电商类目的内容需求，利用AI工具进行Prompt撰写、图文模板开发及素材生成，持续提升模板及素材的丰富度和覆盖度；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，专业不限，计算机、数字媒体、设计、传媒、市场营销等相关专业优先；",
+        "对AIGC及前沿AI技术有浓厚兴趣，熟悉主流AI生图工具，具备良好的Prompt Engineering能力，有实际AI内容创作及生图调优经验优先；",
+        "具备一定的Vibe coding能力，熟悉Cursor、Claude Code、Lovable等AI辅助开发工具，能够借助AI自主搭建轻量化工具或自动化工作流；具备基础编程能力者优先；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-75109",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "字节跳动",
+      "title": "游戏视觉设计实习生 - 绿洲工作室",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7717935798330575109/detail",
+      "responsibilities": [
+        "绿洲工作室2019年4月在北京成立，立足动作与休闲核心赛道，依托移动、PC、主机全平台布局，持续探索 RPG、竞技、休闲、棋牌等多品类精品游戏创作。旗下有《晶核》《雾影猎人》《SlashZero》（又名：《零境·入侵》）...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "负责游戏产品宣发的视觉包装工作，基于产品美术风格负责主视觉设计、相关品牌及运营物料的平面设计等；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，具备美术&设计相关专业背景，平面设计、动画、数媒等美术相关专业；",
+        "熟悉平面排版和视觉传达设计的相关理论，较强的图形和造型功底，熟练使用两款以上2D或3D设计软件，如Photoshop、Illustrator、AE、Blender；",
+        "具备优秀的创意思考能力，热爱游戏，熟悉主流游戏风格，思维活跃，眼界开阔；热爱平面设计并熟悉前沿趋势，对游戏营销有敏锐的洞察力；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-84309",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
+      "company": "字节跳动",
+      "title": "豆包大模型算法实习生（AIGC Agent方向） - Seed MaaS",
+      "city": "上海",
+      "url": "https://jobs.bytedance.com/campus/position/7681026304099584309/detail",
+      "responsibilities": [
+        "团队介绍：作为企业级的大模型服务平台，为高价值生产力场景提供原动力。我们探索先进模型推理、后训练和强化学习、高难度 Benchmark、新一代智能体、Context 和记忆管理等下一代基础设施所需的核心能力。我们也高度重...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "参与Seedream、Seedance等生成模型在AIGC Agent链路中的优化迭代，提升模型生成质量、任务完成能力和用户体验；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，计算机、人工智能、软件工程及相关专业；",
+        "熟悉LLM/VLM/Agent相关技术，具备大模型训练、后训练或Agent优化相关经验，具备模型迭代经验，深入参与以下任一方向的研究或工程实践：",
+        "RFT/RLHF/GRPO/OPD等模型强化与对齐优化技术；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-88101",
+      "careerId": "business-analyst",
+      "careerName": "商业分析 / 策略分析",
+      "company": "字节跳动",
+      "title": "多模态数据开发工程师 - 智能创作",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7667107210964388101/detail",
+      "responsibilities": [
+        "团队介绍：智能创作团队是字节跳动的创作场景业务中台，以AI赋能创造，致力于通过AI技术降低创作门槛，赋能视觉内容生产与创作的智能化升级。团队深度支持抖音、剪映、即梦、豆包、商业化等多个业务线，持续深耕图片与视频生成、智能...",
+        "参与智能创作Seedance、Seedream及Seed VLM视觉大模型后训练的数据生产工作，支持日常数据加工与交付；",
+        "参与上述场景数据处理Pipeline建设与平台能力开发，提升规模化数据处理效率、自助化程度和易用性；"
+      ],
+      "concreteRequirements": [
+        "届获得本科及以上学历；计算机、电子信息、软件工程等相关专业优先；",
+        "熟悉Python、Golang、C++等至少一种编程语言，具备良好的编码能力和习惯，熟悉常用的图像、视频处理库，能够高效地实现多模态数据处理流程；",
+        "掌握至少一项大数据开发相关工具，如Spark/Flink/Hadoop/Ray等；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-19813",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "下一代多模态智能审核大模型及Agentic技术研究-TikTok内容安全算法",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7628214297908119813/detail",
+      "responsibilities": [
+        "团队介绍：国际化内容安全算法研究团队致力于为字节跳动国际化产品的用户维护安全可信赖环境，通过开发、迭代机器学习模型和信息系统以更早、更快发掘风险、监控风险、响应紧急事件，团队同时负责产品基座大模型的研发，我们在研发过程中...",
+        "随着AIGC爆发与内容生态全球化，审核面临策略动态演变、多语言多模态复杂度激增、生成式对抗攻击升级三大挑战，传统\"感知→分类\"范式已触顶。本课题聚焦两大前沿方向：",
+        "多模态审核基座——研究大规模MoE架构训练与路由优化、多模态（文本/图像/视频/音频）跨模态对齐与推理、理解与生成统一建模（Unified Understanding & Generation）、面向审核场景的高质量合成..."
+      ],
+      "concreteRequirements": [
+        "届毕业，获得博士学位，计算机、电子、数学、物理等相关专业；",
+        "丰富的ML/CV/NLP/推荐经验，包括但不限于：",
+        "机器学习/数据挖掘/CV/NLP/多模态等相关竞赛或行业经验；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-44325",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "多媒体客户端开发实习生（短视频）-音视频技术",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7594468189830744325/detail",
+      "responsibilities": [
+        "ByteIntern：面向2027届毕业生（2026年9月-2027年8月期间毕业），为符合岗位要求的同学提供转正机会。",
+        "团队介绍：视频与边缘部门承载了字节跳动的媒体内容分发基建及技术中台，支持了字节全系产品，如抖音、今日头条、番茄小说、西瓜视频等APP的点播、直播、实时通信、图片等多媒体业务发展，同时将业务发展过程中沉淀下来的技术能力和工...",
+        "参与移动端视频多媒体内核的研发；"
+      ],
+      "concreteRequirements": [
+        "届本科及以上学历在读，计算机科学、软件工程或相关专业优先；",
+        "计算机基础扎实，熟悉至少一种编程语言；",
+        "了解音视频基础知识，包括传输协议、封装格式、编解码等方面优先；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-24133",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "反欺诈风控策略实习生 - 国际支付",
+      "city": "上海",
+      "url": "https://jobs.bytedance.com/campus/position/7589108286585424133/detail",
+      "responsibilities": [
+        "团队介绍：国际支付，立足于为字节跳动国际化业务提供专业的支付和金融服务，专注于全球支付产品线的质量和效率，确保为国际产品提供高度可靠和稳定的服务，建立国际支付产品和能力，同时在高效助力业务快速拓展的同时，打造行业领先的支...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "信贷风险数据分析：挖掘信贷交易、用户信贷行为及资信特征，支撑信贷反欺诈（含虚假申请、套现、逾期风险等）策略研究；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，专业不限，数学、统计、计算机、金融相关专业优先；",
+        "具备基本的数据分析能力，掌握至少一种数据分析工具（如SQL、Python或R）；了解可视化工具（如Tableau、Power BI）者更佳；",
+        "逻辑清晰、细致认真，对风控、信贷、支付、反欺诈等领域感兴趣，有强烈的好奇心与学习能力；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-17877",
+      "careerId": "ai-pm",
+      "careerName": "AI 产品经理",
+      "company": "字节跳动",
+      "title": "AI产品运营实习生（安全模型运营方向） - TikTok",
+      "city": "上海",
+      "url": "https://jobs.bytedance.com/campus/position/7719415123073517877/detail",
+      "responsibilities": [
+        "团队介绍：TikTok是一个覆盖150个国家和地区的国际短视频平台，我们希望通过TikTok发现真实、有趣的瞬间，让生活更美好。TikTok在全球各地设有办公室，全球总部位于洛杉矶和新加坡，办公地点还包括纽约、伦敦、都柏...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "协助标注项目管理，定期更新项目进展，跟踪质量、效率等关键指标，及时发现问题并进行根因分析，保障数据的高质量交付；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读；",
+        "能够保证三个月以上、一周5天出勤；",
+        "英语流利，可作为工作语言，适应跨文化沟通；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-21989",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "医疗评估运营实习生（自动评估应用方向） - AI数据与安全",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7716752341000521989/detail",
+      "responsibilities": [
+        "团队介绍：AI 数据与安全团队为 Seed 基座模型及 AI 原生应用提供跨模态数据服务，覆盖数据生产全流程，包含模型评估标准的制定、数据规模化生产、数据飞轮搭建，不断提升数据质量，支持模型快速迭代。",
+        "团队由产品经理、数据工程、数据运营等跨职能人才组成，并通过与 Seed 研究员、行业专家、全球顶尖数据供应商紧密合作，从真实场景中收集反馈并分析模型表现数据，解决 AI 前沿突破过程中的复杂数据问题，推动模型性能与用户体...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，医学信息工程、医学智能影像或数据科学与大数据技术等相关专业；",
+        "具有大模型评测集建设或医疗AI相关工作项目认知/经验优先；了解医疗行业基础知识，熟悉常见医疗场景（临床诊断、病历处理、医疗咨询等），能准确把握医疗数据的专业性与合规性要求，需具备扎实的医疗数据处理经验；",
+        "具备良好的逻辑思维、主动问题分析与解决能力，严谨细致，善于沟通协作，能高效配合医学、产品研发团队完成跨部门协作任务。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-49237",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "行业产品实习生（C侧） - 抖音电商",
+      "city": "上海",
+      "url": "https://jobs.bytedance.com/campus/position/7714652087143549237/detail",
+      "responsibilities": [
+        "团队介绍：抖音电商以“总能发现好东西”为主张，致力于成为用户发现丰富好物的首选平台。众多抖音创作者通过短视频、直播、商城等丰富的形式，给用户提供更个性化、更生动、更高效的消费体验。同时，抖音电商积极引入优质合作伙伴，为商...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "负责日常数据提取、统计工作，对数据波动情况进行深入解读与归因分析，为业务决策提供数据依据；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，统计学、数学、大数据、计算机等相关专业优先；",
+        "精通Excel数据处理与分析，熟练掌握SQL查询语言；具备Tableau等数据可视化工具使用经验者优先；",
+        "拥有产品实习经历者优先，有敏锐的用户产品思维，善于用户研究分析优先；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-29317",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "内容推荐策略运营实习生 - 抖音生态",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7714524710973229317/detail",
+      "responsibilities": [
+        "团队介绍：抖音生态团队，负责抖音旗下产品的生态工作。我们为抖音生态的健康与繁荣，以及对应的用户心智与场景规模负责。通过看清楚影响抖音生态发展的关键问题，推动问题的解决，维持健康的生态发展环境；通过加强平台多参与角色对平台...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "负责抖音内容生态策略运营，深入洞察用户需求，站在用户视角结合数据、调研等信息，识别业务关键问题、提出合理假设，并制定相应的策略方案；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，专业不限，计算机/统计/数学等相关专业优先；",
+        "具备优秀的数据分析与逻辑思维能力，能从复杂数据中定位问题、提出假设并设计验证方案；熟悉大模型相关能力；",
+        "对内容、推荐、用户体验有强烈兴趣和敏锐度，愿意深入理解推荐机制与算法基本原理；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-79717",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "Unity客户端开发实习生 - 抖音直播",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7670475832472979717/detail",
+      "responsibilities": [
+        "团队介绍：直播团队负责为抖音集团旗下产品提供直播服务。团队负责直播平台技术和直播业务研发，打造灵活稳定的直播服务平台，为用户提供优质直播体验，支持电商、本地生活、游戏、节目、多人互动等不同类型的业务场景。直播业务发展迅猛...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "负责Unity3D社交项目的客户端功能模块开发；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，计算机相关专业优先；",
+        "熟练掌握C++、C#、Lua语言，能够独立撰写客户端代码；",
+        "有Unity编辑器开发经验，熟悉Unity编辑器扩展。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-55813",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "推荐算法工程师（ranking与分发策略） - 中国交易与广告",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7669709893340055813/detail",
+      "responsibilities": [
+        "团队介绍：中国交易与广告，基于个性化推荐、深度学习和大模型技术，依托抖音、今日头条、红果短剧、西瓜视频、番茄小说等多元产品，构建抖音电商、生活服务、广告营销等核心营收业务的算法策略和工程架构。部门运用领先的算法能力，精准...",
+        "参与构建和优化抖音、抖音极速版的短剧、漫剧场景下的个性化广告与推荐系统（涵盖冷启动、召回、粗排、精排、混排等链路），提升变现效率与用户体验；",
+        "算法模型优化：应用机器学习、深度学习及强化学习等前沿算法，优化GMV、CVR（转化率）、用户消费时长等业务指标；"
+      ],
+      "concreteRequirements": [
+        "届获得本科及以上学历，计算机、数学、统计等相关专业优先；",
+        "较强的责任意识，沟通能力强，同时具备良好的问题分析与解决能力；",
+        "具备推荐系统、广告算法、搜索引擎或机器学习相关领域的实习经验者优先；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-29461",
+      "careerId": "devops-sre",
+      "careerName": "运维 / SRE 工程师",
+      "company": "字节跳动",
+      "title": "大模型应用实习生-技术风险",
+      "city": "杭州",
+      "url": "https://jobs.bytedance.com/campus/position/7645265900954929461/detail",
+      "responsibilities": [
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "团队介绍：字节跳动技术风险团队，提供变更、资金、运维、蓝军等技术风险领域的基建能力，支撑公司数十条业务线的稳定性建设。同时也在积极探索利用大模型技术，在技术风险领域对基建能力做持续的优化和提升，包括智能化资金核对、发布过...",
+        "探索大模型技术在技术风险领域中的落地应用，提供基于大模型的智能交互、根因定位和异常检测等服务；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，计算机、软件工程、人工智能等相关专业；",
+        "有相关领域项目/研究经验优先，包括但不限于异常检测、日志检测、故障诊断、根因分析等；",
+        "熟练掌握业界主流大语言模型（GPT、ChatGLM、LLaMA等）的算法原理，Fine-Tuning策略、Prompt策略、向量数据库和LangChain等应用范式；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-87525",
+      "careerId": "ai-pm",
+      "careerName": "AI 产品经理",
+      "company": "字节跳动",
+      "title": "Agentic RL For Long Horizon Task - 剪映CapCut",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7628600431010187525/detail",
+      "responsibilities": [
+        "团队介绍：剪映研发团队，主要支持剪映、CapCut、醒图、Hypic、即梦、Dreamina、小云雀、Pippit等多款国内外产品的研发工作，业务覆盖多元化影像创作场景，并孵化了多款AIGC明星产品，相关产品多次登顶国内...",
+        "Seedance2.0发布后，创作Agent进入深水区，无论是漫剧/短剧/视频/图片都有新的飞跃，为了快速满足用户高质量的创作需求，尤其是超过15s的成片，需要一个涉及多轮Function Call的创作Agent去完成...",
+        "Agentic RL在训练 Long-Horizon Tasks有一系列核心难点，本质上比传统RL更复杂，“Agent”不仅要行动，还要规划、分解任务、记忆上下文。"
+      ],
+      "concreteRequirements": [
+        "届毕业，获得博士学位，人工智能、计算机科学、数学相关专业优先；",
+        "具备出色的编程能力，精通Python/C++，熟悉TensorFlow/PyTorch等框架，有自然语言处理（NLP）、计算机视觉（CV）或多模态生成模型（如CLIP、Diffusion Models）项目经验；",
+        "熟悉AIGC工具链（LangChain、AutoGPT）者优先；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-61589",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
+      "company": "字节跳动",
+      "title": "音频多模态推理实习生-Seed大模型人才实习",
+      "city": "上海",
+      "url": "https://jobs.bytedance.com/campus/position/7623005075464161589/detail",
+      "responsibilities": [
+        "团队介绍：字节跳动 Seed 团队成立于 2023 年，致力于寻找通用智能的新方法，追求智能上限，为科技和社会发展作出贡献。",
+        "Seed 团队在 AI 领域拥有长期愿景与决心，团队研究方向涵盖 MLLM、GenMedia、AI for Science、机器人等，在中国、新加坡、美国等地设有实验室和岗位。目前，团队已推出业界领先的通用大模型以及前沿...",
+        "负责音视频多模态场景大模型推理的性能优化，开发和优化多模态场景的推理系统，确保离在线推理性能达到业界领先水平；"
+      ],
+      "concreteRequirements": [
+        "届及以后本科及以上学历在读，人工智能、计算机、自动化、数学相关专业优先；",
+        "熟练使用GPT、Claude、Gemini，Codex等Vibe Coding来提效工作，尤其是能够提高优化上限的经验者优先；",
+        "精通高性能计算优化技术，深入理解计算机体系结构，熟悉CUDA生态，有CUDA/NCCL/CUTLASS开发经验者优先；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-23669",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "大模型算法实习生（国际直播）-TikTok研发",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7594395195867023669/detail",
+      "responsibilities": [
+        "ByteIntern：面向2027届毕业生（2026年9月-2027年8月期间毕业），为符合岗位要求的同学提供转正机会。",
+        "团队介绍：TikTok研发团队，旨在实现TikTok业务的研发工作，搭建及维护业界领先的产品。加入我们，你能接触到包括用户增长、社交、直播、电商C端、内容创造、内容消费等核心业务场景，支持产品在全球赛道上高速发展；也能接...",
+        "在这里， 有大牛带队与大家一同不断探索前沿， 突破想象空间。 在这里，你的每一行代码都将服务亿万用户。在这里，团队专业且纯粹，合作氛围平等且轻松。目前在北京，上海，杭州、广州、深圳分别开放多个岗位机会。"
+      ],
+      "concreteRequirements": [
+        "届本科及以上学历在读，计算机、软件、电子信息等相关专业；",
+        "掌握TensorFlow，PyTorch等社区开源工具中的一种及以上；",
+        "熟练掌握C/C++，Python，Shell编程语言，对数据结构和算法设计有较好的理解；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-47303",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "【实习】基于多模态大模型的视频分析/理解/画质评估及增强与视频智能编码/表达-音视频技术（深圳）",
+      "city": "深圳",
+      "url": "https://jobs.bytedance.com/campus/position/7478576580626647303/detail",
+      "responsibilities": [
+        "团队介绍：视频与边缘部门承载了字节跳动的媒体内容分发基建及技术中台，支持了字节跳动全系产品，如抖音、今日头条、番茄小说、西瓜视频等APP的点播、直播、实时通信、图片等多媒体业务发展，同时将业务发展过程中沉淀下来的技术能力...",
+        "随着4K、HDR等技术成为主流标准，消费者对视频画质的要求日益提升。然而，视频在拍摄、传输和压缩过程中，画质往往受损，影响观看体验。多模态大模型的出现为视频分析、理解、画质评估、及画质增强提供了新的可能性，因此希望能够探...",
+        "画质分析以及人眼感知：利用多模态大模型，深入分析视频内容及画质退化问题，研究人眼对色彩、帧率、清晰度等画质维度的感知能力，从而使得画质评估更为准确，画质增强对退化的处理更为智能，增强的结果更符合人眼主观；"
+      ],
+      "concreteRequirements": [
+        "届及以后毕业，博士在读，人工智能、计算机、数学等相关专业优先；",
+        "精通常见的图像、视频处理算法，掌握常见视觉算法，如分类、检测、分割等；",
+        "具有扎实的编程功底，良好的设计能力和编程习惯；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-41637",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "游戏UI动效设计实习生（女性向二次元游戏） - ZERO36工作室",
+      "city": "上海",
+      "url": "https://jobs.bytedance.com/campus/position/7702349538784741637/detail",
+      "responsibilities": [
+        "团队介绍：ZERO36工作室旗下有《航海王热血航线》、《花亦山心之月》、《初音未来：缤纷舞台》多款游戏产品。",
+        "ZERO，是从0开始，是不念过往，不畏将来；是回到原点，对知识诚实；是一切开始的基础。",
+        "，如果加上°C，即为人体的温度，戒骄戒躁保持初衷，用\"温度\"拉齐大家的目标和价值观，做有温度的产品，有温度的运营，成为一个有温度的团队，欢迎加入我们！"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，动画、数字媒体、视觉设计等相关专业优先；",
+        "熟练使用AE、PS，了解Unity的Animation或粒子系统，能独立完成简单动效从制作到引擎落地；",
+        "有一定的审美和节奏感，能看出动效哪里不顺、哪里多余；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-75237",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "字节跳动",
+      "title": "社交推荐算法工程师（大模型与社交信号驱动） - TikTok算法",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7668653140526975237/detail",
+      "responsibilities": [
+        "团队介绍：TikTok搜推算法团队，负责TikTok短视频产品的基础推荐、搜索算法，加入我们，你能接触到包括搜索、用户增长、社交、直播、内容创造、内容消费等业务场景，直接为核心用户体验负责，支持产品在全球赛道上高速发展。...",
+        "负责TikTok短视频社交推荐算法工作，共同搭建业界领先的推荐系统，为用户提供一流的产品体验；",
+        "深度结合机器学习技术和各场景业务（内容消费、社交、推送、关注等），优化模型和策略，持续提升推荐效果；"
+      ],
+      "concreteRequirements": [
+        "届获得硕士及以上学位，计算机相关专业；",
+        "具备优秀的编码能力，扎实的数据结构和算法功底；",
+        "优秀的分析问题和解决问题的能力，对解决具有挑战性问题充满激情；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-70117",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
+      "company": "字节跳动",
+      "title": "运筹优化算法工程师 - TikTok Shop",
+      "city": "上海",
+      "url": "https://jobs.bytedance.com/campus/position/7667580689662970117/detail",
+      "responsibilities": [
+        "团队介绍：TikTok Shop 是 TikTok 旗下的内容电商业务，致力于成为用户发现并获取优价好物的首选平台。面向直播电商、视频内容电商、货架电商等多元购物场景，国际电商持续为全球用户提供更个性化、更主动、更高效的...",
+        "目前，国际电商算法团队分布在中国、美国、新加坡等多个国家和地区，深度参与全球化业务建设。加入我们，你将有机会面向全球用户、商家和商品生态，与跨区域的产品、工程、运营和业务团队协作，持续提升商品供给质量、用户购物体验、平台...",
+        "Data-国际电商团队是 TikTok Shop 的核心算法技术力量，专注于电商场景下的算法创新与规模化落地，方向包括但不限于：生成式推荐与大规模 Foundation Model、多模态商品理解与内容生成、搜索与导购、..."
+      ],
+      "concreteRequirements": [
+        "届获得本科及以上学历，人工智能、计算机、数学相关专业优先；",
+        "机器学习&统计方面基础扎实，熟悉常用的分类、回归、聚类机器学习和深度学习算法原理和模型结构，有实际应用的经验，有数据挖掘、深度学习相关领域经验优先；",
+        "熟悉Python/Java等编程语言，具备优秀的编码能力，至少熟悉一种常见的机器学习/深度学习平台；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-77746",
+      "careerId": "llm-algo",
+      "careerName": "大模型算法工程师",
+      "company": "字节跳动",
+      "title": "大语言模型算法研究（模型架构优化方向）实习生 - Seed Model",
+      "city": "北京",
+      "url": "https://jobs.bytedance.com/campus/position/7491228188492777746/detail",
+      "responsibilities": [
+        "团队介绍：字节跳动 Seed 团队成立于 2023 年，致力于寻找通用智能的新方法，追求智能上限，为科技和社会发展作出贡献。",
+        "Seed 团队在 AI 领域拥有长期愿景与决心，团队研究方向涵盖 MLLM、GenMedia、AI for Science、机器人等，在中国、新加坡、美国等地设有实验室和岗位。目前，团队已推出业界领先的通用大模型以及前沿...",
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。"
+      ],
+      "concreteRequirements": [
+        "硕士及以上学位在读，计算机等相关专业优先；",
+        "扎实的代码能力与算法基础，熟练掌握Python/C++；IOI、NOI、ACM/ICPC、Kaggle、NeurIPS等竞赛获奖经历者优先；",
+        "熟悉大模型训练与优化技术，有模型参数调优经验或CUDA/Triton编程能力者优先；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "BD-61447",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "字节跳动",
+      "title": "前端开发实习生-TikTok生活服务",
+      "city": "上海",
+      "url": "https://jobs.bytedance.com/campus/position/7472946548906461447/detail",
+      "responsibilities": [
+        "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+        "团队介绍：TikTok是一个覆盖150个国家和地区的国际短视频平台，我们希望通过TikTok发现真实、有趣的瞬间，让生活更美好。TikTok 在全球各地设有办公室，全球总部位于洛杉矶和新加坡，办公地点还包括纽约、伦敦、都...",
+        "TikTok Local Services，我们以‘激发新生活，助力好生意’为使命，致力于成为全球用户与合作伙伴的首选生活服务平台。我们不断努力为用户提供更丰富、独特的生活体验，同时为合作伙伴打造一个包容且公平的健康商业..."
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，计算机、软件工程等相关专业优先；",
+        "热爱计算机科学，对数据分析、前端架构、渲染和性能等技术有热情；",
+        "精通JavaScript、HTML、CSS，熟悉DOM、HTTP协议等前端领域知识，至少掌握一种主流前端框架(如React/Vue等）；"
       ],
       "crawledDate": "2026-12-22"
     }
