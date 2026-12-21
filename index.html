@@ -5930,7 +5930,9 @@
                 });
               }
               if (fresh.length) {
-                JD_CORPUS.unshift(...fresh);
+                // 100% dynamic live mode: replace static placeholder JDs completely with today's live crawled JDs!
+                JD_CORPUS.length = 0;
+                JD_CORPUS.push(...fresh);
                 if (state && state.activeModule === 'match' && state.match && state.match.subView === 'jds') {
                   const area = document.getElementById('match-subview-area');
                   if (area) renderJDCorpusBrowser(area);
@@ -7221,9 +7223,9 @@ ${JSON.stringify(allCareersCatalog)}
           <div class="bg-white rounded-3xl border border-gray-200/80 p-5 sm:p-6 space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
-                <h3 class="text-base font-bold text-gray-900">200 份真实校招 JD 要求库</h3>
+                <h3 class="text-base font-bold text-gray-900">${liveJdMeta.liveCount > 0 ? `每日实时校招 JD 库（全部 ${liveJdMeta.liveCount} 份均为最新动态抓取）` : `每日实时校招 JD 库`}</h3>
                 <p class="text-xs text-gray-500 mt-0.5">${liveJdMeta.updatedAt && liveJdMeta.liveCount > 0
-      ? `已开启每日早 7:00 自动抓取 · 最近更新：${escapeHtml(liveJdMeta.updatedAt)}（含 ${liveJdMeta.liveCount} 份实时最新校招 JD）`
+      ? `每日早 7:00 全自动刷新 · 最近同步：${escapeHtml(liveJdMeta.updatedAt)} · 今日实时源：${escapeHtml((liveJdMeta.sources || []).join('、') || '国内校招官网')}（已隐藏旧占位样本，仅展示最新实时 JD）`
       : '支持按星图行业或按公司分层浏览（优先国内校招企业，外链严格 1 对 1 核验）；接入 GitHub Actions 后每日早 7:00 自动同步最新校招 JD。'}</p>
               </div>
               <div class="flex items-center gap-1.5 bg-gray-100 p-1 rounded-full shrink-0 self-start sm:self-auto">
