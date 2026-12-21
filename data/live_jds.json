@@ -1,6 +1,504 @@
 {
-  "updatedAt": null,
-  "note": "由 .github/workflows/daily_jd_sync.yml 每天北京时间 07:00 自动抓取并更新",
-  "sources": [],
-  "jds": []
+  "updatedAt": "2026-12-22 01:24",
+  "sources": [
+    "美团"
+  ],
+  "count": 25,
+  "jds": [
+    {
+      "jdId": "MT-84690",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "财务科技-AI全栈实习生",
+      "city": "北京市、上海市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=3647684690&highlightIdentifier=campus",
+      "responsibilities": [
+        "从用户与业务出发，独立完成需求挖掘、产品方案设计与功能定义，对结果负责。",
+        "一个人全栈落地：自己设计、自己开发、自己上线——后端（API、业务逻辑、数据）+ 前端（界面、交互、可视化）一肩挑，快速做出可验证的产品原型并迭代。",
+        "参与 AI Agent 产品的从 0 到 1：设计并实现 Agent Loop（任务拆解、工具/Skill 调用、记忆管理），把财务真实场景跑通到能用、好用。"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历，专业不限，有产品 sense + 能自己写代码者优先。",
+        "具备独立做产品的能力：能想清楚做什么、为什么做，也能动手把它实现出来。",
+        "具备全栈开发能力：熟悉前端（React / Vue + HTML/CSS/JS）与后端（如 Java / Spring Boot，或 Node/Python 等），能独立完成一个完整功能从前到后的开发。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-35243",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "美团",
+      "title": "北京-CLC-到餐-轻快餐供给数据实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4986735243&highlightIdentifier=campus",
+      "responsibilities": [
+        "支持轻快餐供给侧策略的日常分析与运营流程，能够通过 SQL 或者 AI 进行取数、数据清洗并完成结果处理；",
+        "根据现有指标口径与经营监控机制，承担常态化数据运营执行（日报周报数据维护、指标核对与异动跟进），保障机制落地；",
+        "基于日常运营反馈，参与迭代优化指标体系、口径规则与分析模板；"
+      ],
+      "concreteRequirements": [
+        "大学本科/研究生在读；每周实习时间不少于4天，至少实习3个月，能实习半年以上优先；",
+        "数学、统计学、计算机、理科等相关专业优先，熟练使用 SQL，熟悉常见数据处理工具；",
+        "具备良好的逻辑思维和数据处理能力，能够基于数据发现问题并支撑运营改进；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-52996",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "招聘实习生（服体-1月）",
+      "city": "武汉市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5001852996&highlightIdentifier=campus",
+      "responsibilities": [
+        "我们的职责是为公司招到合适的人才，为业内的优秀候选人在公司内匹配合适的位置。在这个岗位上，你可以：",
+        "深入了解业务现状和需求，借助各类AI辅助工具快速学习理解业务背景、提炼人才画像关键词，辅助输出更精准的招聘寻访策略；",
+        "通过主动寻访等方式与各领域优秀候选人建立联系；在寻访过程中，尝试使用AI工具辅助精准推动与人选的深入交互，提升人才甄选效率；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历，不限专业，热烈欢迎对于HR或者招聘智能化建设有热情的同学。",
+        "具备良好的学习、反思、沟通协作和逻辑思维能力，有强烈的责任心、韧劲和耐心；能主动学习并使用AI工具高效推动日常工作"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-30253",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "美团",
+      "title": "供给策略实习生",
+      "city": "北京市、上海市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5005930253&highlightIdentifier=campus",
+      "responsibilities": [
+        "业务数据分析：使用数据分析工具进行项目业务数据提取、分析及监控，支持项目目标制定、实施过程的前期数据分析工作，以支持运营策略输出和落地；",
+        "项目运营支持：根据项目各项主要策略执行推动前线落地，追踪项目进度持续在轨",
+        "跨部门协同及资源拉通：对接各类协同方，协调各方资源，推动关键运营策略落地"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历，统计学、数学、计算机等相关专业优先。",
+        "熟练掌握数据分析工具，具备在商业场景进行数据分析的能力，具备1年以上数据分析相关工作经验，有平台类业务背景者优先。",
+        "细致、有责任心，对业务具备好奇心和学习意愿"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-62166",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "美团",
+      "title": "小游戏联运运营实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5004862166&highlightIdentifier=campus",
+      "responsibilities": [
+        "跟踪小游戏市场动态，开展游戏体验、评测及引入分析。",
+        "参与联运游戏日常运营，包括新游测试、资源位管理及活动运营。",
+        "跟踪核心业务指标，开展数据分析与运营复盘，挖掘业务增长机会。"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历在读，热爱游戏，对小游戏行业有浓厚兴趣。",
+        "逻辑思维清晰，具备良好的数据分析能力，熟悉数据分析技能。",
+        "学习能力强，积极主动，有责任心，每周可实习4天以上，持续3个月以上。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-59893",
+      "careerId": "ai-pm",
+      "careerName": "AI 产品经理",
+      "company": "美团",
+      "title": "UI与视觉设计实习生 UI & Visual Design Intern",
+      "city": "深圳市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4939759893&highlightIdentifier=campus",
+      "responsibilities": [
+        "产品 UI/UX 设计： 参与 LongCat AI 产品&官网的 Web 端设计，重点关注页面布局、信息层级、交互体验、响应式适配及 UI 视觉品质。",
+        "产品体验优化： 理解产品功能与用户需求，参与交互方案探索、用户流程梳理及产品体验迭代。",
+        "设计系统建设： 参与 Design System、组件库及 UI 规范的搭建与完善，提升产品设计的一致性与复用效率。"
+      ],
+      "concreteRequirements": [
+        "具备 Web UI/UX 设计经验： 有实际网页端产品设计项目，理解基础交互逻辑、用户流程、组件状态及响应式设计。",
+        "优秀的 UI 审美与视觉基本功： 具备国际化设计视野，擅长信息排版、交互效果与界面细节，对设计品质有较高要求。",
+        "具备产品思维： 能够理解功能需求与使用场景，将复杂信息转化为清晰、美观、易用的产品界面。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-77982",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "招聘实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4880977982&highlightIdentifier=campus",
+      "responsibilities": [
+        "负责协助招聘经理完成岗位招聘；",
+        "筛选简历、电话面试、安排面试等招聘流程，并及时反馈；",
+        "协助上级领导完成其他人力资源相关工作。"
+      ],
+      "concreteRequirements": [
+        "大学本科及以上学历，人力资源管理、心理学等相关专业优先；",
+        "具备良好的沟通能力和团队协作精神；",
+        "对招聘工作有浓厚兴趣，有责任心和执行力；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-92706",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "综合分析实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4994892706&highlightIdentifier=campus",
+      "responsibilities": [
+        "协助团队进行非敏感业务数据的收集、整理与分析工作。",
+        "支持部门相关需求的响应，提供基础数据支持与初步分析。",
+        "协助整理分析材料，输出结构化文档与可视化图表。"
+      ],
+      "concreteRequirements": [
+        "大学本科在读，财务、经济、管理、统计等相关专业优先。",
+        "熟练使用办公软件，具备基础数据处理能力。",
+        "具备较强的逻辑思维和沟通能力，能够理解业务语言与财务语言的转换。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-86530",
+      "careerId": "product-manager",
+      "careerName": "产品经理",
+      "company": "美团",
+      "title": "闪购-导购Agent产品经理实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4985986530&highlightIdentifier=campus",
+      "responsibilities": [
+        "负责美团即时零售AI导购产品的规划与迭代，围绕用户选购中的复杂场景，设计能帮用户做出购买决策的导购体验。",
+        "搭建并维护AI导购评测体系，设计意图识别准确率、有效导购率、复用率等核心指标的评测方案，构建简单/复杂意图分层的评测标准，持续定位体验瓶颈并驱动优化。",
+        "负责 AI 导购 C 端体验设计与优化，围绕用户从表达需求、浏览推荐、商品对比到下单购买的完整链路，优化交互形式、信息呈现与操作路径，降低用户理解和决策成本，提升导购体验的流畅度与购买转化。"
+      ],
+      "concreteRequirements": [
+        "对 AI 有浓厚兴趣，愿意主动探索和实践，也善于理解用户需求、发现产品体验中的问题加分。",
+        "对AI和Agent有浓厚兴趣和一定了解，能理解意图识别、Skill编排、护栏设计、黑板模式等核心概念，并具备将其转化为产品方案的能力。",
+        "愿意学习Agent运行原理，摸索模型、Harness生效边界。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-53230",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "美团",
+      "title": "HR招聘实习生",
+      "city": "北京市、上海市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=2927053230&highlightIdentifier=campus",
+      "responsibilities": [
+        "支持Keeta业务国内外的招聘工作；",
+        "招聘全流程安排：岗位需求对齐、招聘渠道维护、简历寻访开源、面试协调安排等；",
+        "招聘项目支持：招聘基本功建设项目、面试体验项目等；"
+      ],
+      "concreteRequirements": [
+        "对互联网HR工作有热情，英语可以作为工作语言；",
+        "熟练使用办公软件，具有一定的数据分析能力；",
+        "具备主人翁意识，对所负责的工作有闭环思维，事事有交代；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-67714",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "资产配置实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4994567714&highlightIdentifier=campus",
+      "responsibilities": [
+        "车辆信息核实与系统维护：与一线核实车辆实际去向与使用状态，完成系统调拨提交与数据整理；资产责任人系统校准、新车配置信息批量维护；",
+        "资产盘点：参与定期资产盘点统筹推进，未盘资产沟通确认、盘点数据整理、盘点单审批、进度晾晒，异常分类归集与买赔跟进；",
+        "资产入库与处置：到货验收确认与系统建档、标签打印邮寄、处置回款单据核实；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历，每周在职 4 天及以上；",
+        "对互联网行业及智能驾驶、无人车领域有浓厚兴趣；",
+        "细致严谨、责任心强，对数据敏感，能高质量完成运营工作；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-20715",
+      "careerId": "pmo-delivery",
+      "careerName": "项目管理 / 交付经理",
+      "company": "美团",
+      "title": "软件交付决策规划实习生",
+      "city": "北京市、深圳市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4982120715&highlightIdentifier=campus",
+      "responsibilities": [
+        "以下岗位职责的任意一种",
+        "参与无图自动驾驶模型的研发工作，提升模型泛化能力，适配城市道路、非结构化园区等多场景，方向包括但不限于(生成式模型/VLA/VLM)等。",
+        "负责交互决策规划算法（Rule-based/ML-based）开发、验证和测试，提升自动车在纯无图下复杂场景博弈能力。"
+      ],
+      "concreteRequirements": [
+        "有良好的逻辑思维，能独立解决问题的能力，具备沟通和抽象能力；",
+        "具备基础编程能力，熟悉主流语言中的一种 C++、Python；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-56224",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "静态感知实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4980956224&highlightIdentifier=campus",
+      "responsibilities": [
+        "参与静态感知研发和工程落地，包括数据、模型、评测、后处理等内容。",
+        "参与研发道路元素算法，包括但不限于车道线、路沿、停止线、路面标识、路口、人行道等；",
+        "参与研发无图端到端算法，包括但不限于车道拓扑、多图源融合、长时空模型、导航模型、VLM/VLA等。"
+      ],
+      "concreteRequirements": [
+        "需要每周至少实习3天，至少实习3个月，能吃苦，自驱力强。",
+        "具有良好的深度学习基础，熟悉CNN、Transformer等模型，具有实际应用的模型调优经验。",
+        "熟练掌握Python/C++，有良好的编程习惯。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-09155",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "海外效果广告投放实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5004709155&highlightIdentifier=campus",
+      "responsibilities": [
+        "协助制定并执行海外市场的效果广告投放策略，提升广告转化率和ROI。",
+        "配合团队完成广告素材的测试与迭代，提升素材表现力。"
+      ],
+      "concreteRequirements": [
+        "大学本科及以上学历，市场营销、广告、传媒或相关专业优先。",
+        "对海外市场及数字营销有浓厚兴趣，具备基础的数据分析能力。",
+        "英语读写能力良好，能熟练使用办公软件及基础数据分析工具。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-14665",
+      "careerId": "tech-consulting",
+      "careerName": "科技咨询 / 行业顾问",
+      "company": "美团",
+      "title": "【实习】Keeta-后台产品实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5006914665&highlightIdentifier=campus",
+      "responsibilities": [
+        "推动销售团队的流程和动作产品化和线上化，通过系统帮助销售团队提效。",
+        "处理前线BD的反馈和问题咨询",
+        "市场调研，以及其他日常取数和数据分析工作"
+      ],
+      "concreteRequirements": [
+        "思维缜密，逻辑严谨；学习能力强，能在较短时间内了解系统和业务；",
+        "有客户同理心，有产品敏感度，对于不理解的场景能追问，对于不合理的场景能提出；",
+        "有一定的产品思考或者经验，能在中高阶同学指导下完成复杂度适中的工作；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-13597",
+      "careerId": "ai-pm",
+      "careerName": "AI 产品经理",
+      "company": "美团",
+      "title": "办公AI产品运营（实习）",
+      "city": "北京市、上海市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5004013597&highlightIdentifier=campus",
+      "responsibilities": [
+        "参与参与美团企业平台信息网络AI产品（办公Agent、数字员工、AI Native IM）及知识管理产品（学城文档、多维表格及相关AI能力）的产品运营工作，具体包括：",
+        "以AI工具为核心对象，策划并执行面向内部员工的产品推广内容与用户增长活动，推动AI工具从“知道”到“用起来”的转化",
+        "跟踪AI产品核心运营指标（激活率、留存率、场景渗透率），整理数据报告，输出可落地的用户行为洞察"
+      ],
+      "concreteRequirements": [
+        "在校本科生或研究生，每周可投入4天及以上，实习周期3个月以上",
+        "对AI产品有浓厚兴趣，本人是AI工具（大模型/Agent/AI办公类产品）的日常重度用户，能清晰描述自己的使用体验与判断",
+        "具备基础数据分析能力，有SQL或Python基础者更佳"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-48428",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "闪购-Agent产品实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4988448428&highlightIdentifier=campus",
+      "responsibilities": [
+        "Agent 产品与任务体验设计： 参与任务发起、配置、任务确认、进度反馈及结果呈现等全链路体验设计，结合 Agent 能力特点，持续降低商家使用门槛。",
+        "Agent 能力建设与探索： 参与经营任务及 Skill 的方案设计、调试与效果验证，通过动手实践探索 AI 解决实际业务问题的方式。",
+        "产品质量与体验改善： 基于线上数据、质量评测及商家反馈发现问题，独立开展数据分析与问题归因，完整参与「问题发现—归因分析—方案优化—上线验证」的产品迭代闭环。"
+      ],
+      "concreteRequirements": [
+        "本科或硕士在读，2027 届及以后毕业，可连续实习 6 个月以上，每周到岗 4 天以上。",
+        "对 AI 有强烈的兴趣和好奇心，有主流 AI 产品及 Agent 的深度使用经验，能够清楚地分享自己如何利用 AI 解决实际问题。",
+        "具备良好的逻辑思维、问题分析及结构化表达能力，能够从复杂信息中提炼核心问题。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-96670",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "自动驾驶软件测试实习生",
+      "city": "深圳市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4998596670&highlightIdentifier=campus",
+      "responsibilities": [
+        "参与自动驾驶实车与仿真测试，分析在途/末端/路由规划等模块的行为表现，识别问题根因，为策略改进提供数据支撑与可行性建议。",
+        "监控核心业务指标波动，执行问题下钻分析，推动问题闭环验证，持续追踪版本迭代质量。",
+        "承担自动驾驶问题的分类聚合与根因分析，跟进研发侧修复进展，掌握从问题识别到闭环的完整链路。"
+      ],
+      "concreteRequirements": [
+        "计算机 / 机械工程/ 大数据等相关专业应届或在读，本科及以上。",
+        "责任心强，能独立负责某个模块的测试质量与问题跟进，对自己经手的事有始有终。",
+        "主动性好，面对模糊问题能自驱探索、推进落地，不依赖被安排。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-99717",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "搜推产品实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4965999717&highlightIdentifier=campus",
+      "responsibilities": [
+        "协助产品分析搜推分场景数据，评估搜推效率。",
+        "负责基础体验的走查、评估，并跟进各类Badcase的解决进度、解决效果；定期针对线上问题做效果回归。",
+        "独立完成部分需求分析与产品功能，撰写产品相关文档。"
+      ],
+      "concreteRequirements": [
+        "硕士研究生在读，2028年及以后毕业；",
+        "擅长数据分析，熟练使用数据分析工具及sql；",
+        "具有较强的逻辑思维能力，沟通协作能力；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-51866",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "无人车业务部-感知世界模型算法实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4728251866&highlightIdentifier=campus",
+      "responsibilities": [
+        "研发面向自动驾驶的世界模型技术，包括搭建训练&推理框架、效率优化等。",
+        "于自动驾驶场景落地世界模型相关技术，不限于长尾场景生成、闭环数据仿真、World Action Model训练等，提升自动驾驶真值质量和感知效果。"
+      ],
+      "concreteRequirements": [
+        "本科或以上学历，计算机、电子、应用数学等相关方向。",
+        "具有良好的深度学习基础，熟悉WM、多模态大模型等领域，具有实际应用的模型调优经验。",
+        "熟练掌握Python/C++，有良好的编程习惯。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-87319",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "招聘实习生",
+      "city": "武汉市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4526687319&highlightIdentifier=campus",
+      "responsibilities": [
+        "我们的职责是为公司招到合适的人才，为业内的优秀候选人在公司内匹配合适的位置。在这个岗位上，你可以：",
+        "深入了解业务现状和需求，借助各类AI辅助工具快速学习理解业务背景、提炼人才画像关键词，辅助输出更精准的招聘寻访策略；",
+        "通过主动寻访等方式与各领域优秀候选人建立联系；在寻访过程中，尝试使用AI工具辅助精准推动与人选的深入交互，提升人才甄选效率；"
+      ],
+      "concreteRequirements": [
+        "本科及以上学历，不限专业，热烈欢迎对于HR或者招聘智能化建设有热情的同学。",
+        "具备良好的学习、反思、沟通协作和逻辑思维能力，有强烈的责任心、韧劲和耐心；能主动学习并使用AI工具高效推动日常工作"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-90033",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "美团",
+      "title": "营销和产品运营实习生",
+      "city": "上海市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5000290033&highlightIdentifier=campus",
+      "responsibilities": [
+        "热点选题策划：基于平台特点、城市特性与用户需求，结合时令节日、站内外新趋势及本地特色内容，参与热点话题的识别与筛选（时令实况、新店开业、演出赛事、节庆活动等），挖掘真正值得做的选题，把握城市节奏与选题方向",
+        "内容质量把控：负责热点内容审核把关，检验并沉淀内容质量标准（选题时效性、图文与主题匹配度、名实一致等维度），对内容进行筛选、评级与退改建议，保障上线内容的专业性与可看性",
+        "AI 工具建设：参与热点内容 AI 工具的建设与迭代，将内容质量标准沉淀为工具能力，帮助城市提升内容产出效率与质量，利用 AI 热点预测能力提前捕捉站内外趋势，提升选题策划的时效性与命中率"
+      ],
+      "concreteRequirements": [
+        "大学本科及以上学历，专业不限，广告、新闻传播、市场营销、视觉传达等相关专业优先",
+        "对热点敏感、日常重度使用内容社区（小红书/大众点评/抖音），有笔记撰写、公众号运营或内容审核经验者优先",
+        "有较强的 ownership 和责任心，踏实认真，兼具执行力和自驱力"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-74028",
+      "careerId": "backend-dev",
+      "careerName": "后端开发工程师",
+      "company": "美团",
+      "title": "职能招聘实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4901074028&highlightIdentifier=campus",
+      "responsibilities": [
+        "沟通需求：了解清楚业务需求、痛点，讨论清楚人才画像和寻访方向；",
+        "寻访：摸清目标公司相关职能团队架构，努力与目标候选人建立起联系，了解清楚候选人的诉求，对候选人有初步判断并介绍清楚我们的机会；",
+        "跟进流程：双向沟通候选人及业务部门，协调时间、安排面试，跟进面试全流程；"
+      ],
+      "concreteRequirements": [
+        "届及以后的本科或研究生；",
+        "良好的逻辑思维，条理清晰，沟通能力强，踏实肯干，积极上进，细心认真，有责任感；",
+        "能够稳定实习3个月及以上，每周出勤4天以上 。"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-64634",
+      "careerId": "solutions-architect",
+      "careerName": "解决方案架构师",
+      "company": "美团",
+      "title": "自动驾驶软件测试实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4994864634&highlightIdentifier=campus",
+      "responsibilities": [
+        "负责美团自动车自动驾驶产品工程框架和算法模型迭代质量保障工作；",
+        "参与制定测试相关流程、策略、方法和工具等创新，努力提升测试的质量和效率；",
+        "沉淀通用测试解决方案，负责关键专项建设，开发相关工具平台；解决测试过程中的复杂技术问题。"
+      ],
+      "concreteRequirements": [
+        "熟练掌握C++/Shell/Python等至少一种编程语言，熟练使用vibe-coding工具进行代码开发，对AI充满热情；",
+        "了解软件开发和测试流程；",
+        "对新技术有快速学习的能力，对未接触过的难题有较快解决能力，良好的思维逻辑能力；"
+      ],
+      "crawledDate": "2026-12-22"
+    },
+    {
+      "jdId": "MT-05419",
+      "careerId": "user-ops",
+      "careerName": "用户 / 增长运营",
+      "company": "美团",
+      "title": "空间运营CoE-绘图实习生",
+      "city": "北京市",
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=4981305419&highlightIdentifier=campus",
+      "responsibilities": [
+        "负责办公空间布局设计与优化，将多源格式存量图纸按制图规范标准化绘制，输出统一格式的平面图并录入图纸系统。",
+        "管理并维护空间图纸数据库，保障图纸信息的准确性、完整性与时效性。",
+        "协同空间运营团队，基于业务需求制定空间规划方案，并推动方案落地实施。"
+      ],
+      "concreteRequirements": [
+        "大学本科及以上学历，建筑、室内设计、环境设计、土木工程等相关专业背景。",
+        "熟练使用绘图软件，能看懂建筑平面图并独立完成高质量图纸输出。",
+        "具备良好的空间理解能力与审美素养，绘图细致严谨、出错率低。"
+      ],
+      "crawledDate": "2026-12-22"
+    }
+  ]
 }
