@@ -1,0 +1,7 @@
+_worker.js
+wrangler.jsonc
+scripts
+.github
+.git
+README.md
+.gitignore
