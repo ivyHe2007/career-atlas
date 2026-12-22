@@ -5933,7 +5933,7 @@
                 // 100% dynamic live mode: replace static placeholder JDs completely with today's live crawled JDs!
                 JD_CORPUS.length = 0;
                 JD_CORPUS.push(...fresh);
-                if (state && state.activeModule === 'match' && state.match && state.match.subView === 'jds') {
+                if (state && state.activeView === 'match' && state.match && state.match.subView === 'jds') {
                   const area = document.getElementById('match-subview-area');
                   if (area) renderJDCorpusBrowser(area);
                 }
@@ -7104,8 +7104,19 @@ ${JSON.stringify(allCareersCatalog)}
 
       let bodyHtml = '';
 
+      const INDUSTRY_COMPANY_ORDER = {
+        'ind-semi': ['华为海思', '华为', '紫光展锐', '中芯国际', '小米', 'OPPO', 'vivo', '海康威视'],
+        'ind-comm': ['华为', '华为海思', '中兴通讯', '小米', 'OPPO', 'vivo', '海康威视', '美的集团', '京东方 BOE'],
+        'ind-internet': ['字节跳动', '腾讯', '阿里巴巴', '美团', '京东', '网易', '小红书', '百度'],
+        'ind-ai': ['字节跳动', '腾讯', '百度', '阿里巴巴', '华为', '华为海思', '小米', '小红书'],
+        'ind-auto': ['比亚迪', '蔚来 NIO', '华为', '小米', '大疆 DJI', '海康威视'],
+        'ind-finance': ['腾讯', '字节跳动', '美团', '京东', '网易', '小红书'],
+        'ind-energy': ['比亚迪', '美的集团', '华为', '京东方 BOE', '海康威视', '中芯国际']
+      };
+
       if (jdBrowseMode === 'atlas') {
         const indPortals = INDUSTRY_OFFICIAL_PORTALS[activeL1.id] || [];
+        const allowedOrder = INDUSTRY_COMPANY_ORDER[activeL1.id] || null;
         bodyHtml = `
           <div class="bg-white rounded-3xl border border-gray-200/80 p-5 sm:p-6 space-y-5">
             <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3 pb-4 border-b border-gray-100">
@@ -7136,7 +7147,18 @@ ${JSON.stringify(allCareersCatalog)}
             <div class="space-y-3">
               <div class="text-[11px] text-gray-400">以下为本行业的 Level 2 细分方向，点击任意方向展开查看对应的 Level 3 真实校招 JD：</div>
               ${activeL1.children.map(l2 => {
-                const l2Jds = l2.careers.flatMap(cid => jdByCareer[cid] || []);
+                let l2Jds = l2.careers.flatMap(cid => jdByCareer[cid] || []);
+                if (allowedOrder) {
+                  const allowedSet = new Set(allowedOrder);
+                  l2Jds = l2Jds
+                    .filter(j => allowedSet.has(j.company))
+                    .sort((a, b) => {
+                      const ra = allowedOrder.indexOf(a.company);
+                      const rb = allowedOrder.indexOf(b.company);
+                      if (ra !== rb) return ra - rb;
+                      return String(a.title || '').localeCompare(String(b.title || ''), 'zh-CN');
+                    });
+                }
                 const isOpen = jdOpenL2Id === l2.id;
                 return `
                   <div class="rounded-2xl border border-gray-200/80 overflow-hidden">
