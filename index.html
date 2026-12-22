@@ -5916,6 +5916,7 @@
                 const cObj = CAREER_MAP[item.careerId] || null;
                 fresh.push({
                   jdId: item.jdId || ('LIVE-' + Math.random().toString(36).slice(2, 7).toUpperCase()),
+                  industryId: item.industryId || null,
                   careerId: cObj ? cObj.id : 'product-manager',
                   careerName: cObj ? cObj.name : (item.careerName || '校招热门岗位'),
                   company: item.company,
@@ -7151,7 +7152,7 @@ ${JSON.stringify(allCareersCatalog)}
                 if (allowedOrder) {
                   const allowedSet = new Set(allowedOrder);
                   l2Jds = l2Jds
-                    .filter(j => allowedSet.has(j.company))
+                    .filter(j => allowedSet.has(j.company) && (!j.industryId || j.industryId === activeL1.id))
                     .sort((a, b) => {
                       const ra = allowedOrder.indexOf(a.company);
                       const rb = allowedOrder.indexOf(b.company);
