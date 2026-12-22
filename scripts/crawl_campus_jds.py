@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Career Atlas 每日国内校招 JD 精选同步脚本 (v7 - 200份精选 · 实拍核验补齐华为海思/中芯国际/大疆)
+Career Atlas 每日国内校招 JD 精选同步脚本 (v8 - 200份精选 · 严格行业白名单与顺序对齐)
 - 运行环境：GitHub Actions (每日北京时间 07:00 自动触发，支持手动触发)
 - 本版核心升级：
   1. 内置 9 份官方实拍截图核验的校招 JD（华为海思 1 份 + 中芯国际 4 份 + 大疆 DJI 4 份），每日同步必定保底入库并严格按大厂按钮顺序排在对应行业最前
@@ -141,8 +141,9 @@ MANUAL_VERIFIED_JDS: List[Dict] = [
     },
     {
         "jdId": "DJI-MM01",
-        "careerId": "cv-eng",
-        "careerName": "计算机视觉工程师",
+        "targetIndustry": "ind-auto",
+        "careerId": "ad-perception",
+        "careerName": "自动驾驶感知算法工程师",
         "company": "大疆 DJI",
         "title": "多媒体算法工程师（深圳）",
         "city": "广东·深圳市",
@@ -161,8 +162,9 @@ MANUAL_VERIFIED_JDS: List[Dict] = [
     },
     {
         "jdId": "DJI-LLM01",
-        "careerId": "inference-opt",
-        "careerName": "推理优化工程师",
+        "targetIndustry": "ind-auto",
+        "careerId": "robotics-algo",
+        "careerName": "机器人算法工程师",
         "company": "大疆 DJI",
         "title": "大模型推理部署算法工程师（深圳）",
         "city": "广东·深圳市",
@@ -429,6 +431,8 @@ def classify_career(title: str, desc: str = "", extra: str = "") -> Tuple[Option
 
 
 def match_industry(jd: Dict) -> List[str]:
+    if jd.get("targetIndustry"):
+        return [jd["targetIndustry"]]
     company = jd["company"]
     cid = jd["careerId"]
     title = jd["title"]
@@ -1064,7 +1068,11 @@ def select_curated_200(all_jds: List[Dict]) -> List[Dict]:
             selected.insert(0, mj)
             used_keys.add(mk)
 
-    return selected[:TARGET_TOTAL]
+    final_list = []
+    for item in selected[:TARGET_TOTAL]:
+        clean = {k: v for k, v in item.items() if k != "targetIndustry"}
+        final_list.append(clean)
+    return final_list
 
 
 def main():
